@@ -1,0 +1,183 @@
+<resources>
+    <string name="app_name">Smart Expense Tracker</string>
+    <string name="currency" translatable="false">TND</string>
+    <string name="support_phone" translatable="false">+21600000000</string>
+    <string name="support_sms_body">Hello, I need help with Smart Expense Tracker.</string>
+
+    <!-- Login / Register -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to manage your finances</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="btn_login">Log in</string>
+    <string name="link_register">No account? Register</string>
+    <string name="register_title">Create account</string>
+    <string name="btn_register">Register</string>
+    <string name="link_login">Already have an account? Log in</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="error_email_invalid">Enter a valid email</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_email_taken">This email is already registered</string>
+    <string name="error_login_failed">Wrong email or password</string>
+    <string name="error_account_disabled">This account has been deactivated</string>
+    <string name="msg_registered">Account created. Please log in.</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_access_denied">Access denied</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_stats">Stats</string>
+
+    <!-- Dashboard -->
+    <string name="greeting">Hello, %1$s</string>
+    <string name="label_income">Income</string>
+    <string name="label_expenses">Expenses</string>
+    <string name="label_balance">Balance this month</string>
+    <string name="label_budget">Monthly budget</string>
+    <string name="no_budget">No budget set for this month</string>
+    <string name="no_budget_short">no budget</string>
+    <string name="budget_summary">%1$s of %2$s used (%3$d%%)</string>
+    <string name="recent_transactions">Recent transactions</string>
+    <string name="no_transactions">No transactions yet</string>
+    <string name="expense_summary">Top spending this month</string>
+    <string name="no_expenses">No expenses this month</string>
+
+    <!-- Transactions -->
+    <string name="add_transaction">Add transaction</string>
+    <string name="edit_transaction">Edit transaction</string>
+    <string name="hint_title">Title</string>
+    <string name="hint_amount">Amount</string>
+    <string name="type_income">Income</string>
+    <string name="type_expense">Expense</string>
+    <string name="label_category">Category</string>
+    <string name="hint_description">Description (optional)</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="pick_date">Date: %1$s</string>
+    <string name="error_title_required">Title is required</string>
+    <string name="error_amount_invalid">Enter an amount greater than 0</string>
+    <string name="error_category_required">Choose a category</string>
+    <string name="msg_saved">Saved</string>
+    <string name="msg_deleted">Deleted</string>
+    <string name="msg_not_saved">Could not save</string>
+    <string name="confirm_delete_title">Delete transaction?</string>
+    <string name="confirm_delete_msg">This cannot be undone.</string>
+    <string name="history_title">Transaction history</string>
+    <string name="all_transactions_title">All transactions (read only)</string>
+    <string name="hint_search">Search title or description</string>
+    <string name="all_categories">All categories</string>
+    <string name="date_from">From</string>
+    <string name="date_to">To</string>
+    <string name="btn_reset">Reset</string>
+    <string name="transaction_count">%1$d transactions</string>
+    <string-array name="filter_types">
+        <item>All types</item>
+        <item>Income</item>
+        <item>Expense</item>
+    </string-array>
+
+    <!-- Budget -->
+    <string name="budget_title">Monthly budget</string>
+    <string name="hint_budget_amount">Spending limit</string>
+    <string name="btn_save_budget">Save budget</string>
+    <string name="label_spent">Spent: %1$s</string>
+    <string name="label_remaining">Remaining: %1$s</string>
+    <string name="status_ok">You are within your budget.</string>
+    <string name="status_warning">Warning: you have used 80 percent or more of your budget.</string>
+    <string name="status_exceeded">Alert: you have exceeded your budget!</string>
+    <string name="msg_budget_saved">Budget saved</string>
+    <string name="prev_symbol" translatable="false">&lt;</string>
+    <string name="next_symbol" translatable="false">&gt;</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="label_total_income">Total income</string>
+    <string name="label_total_expenses">Total expenses</string>
+    <string name="label_total_balance">Total balance</string>
+    <string name="highest_category">Highest spending category (this month)</string>
+    <string name="expenses_by_category">Expenses by category (this month)</string>
+    <string name="monthly_comparison">Monthly spending (last 6 months)</string>
+    <string name="vs_last_month">Compared with last month: %1$s</string>
+    <string name="btn_send_summary">Send monthly summary notification</string>
+    <string name="msg_summary_sent">Summary notification sent</string>
+    <string name="none">None</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Budget alerts</string>
+    <string name="notif_channel_desc">Warnings when your budget is almost used or exceeded</string>
+    <string name="notif_warning_title">Budget warning</string>
+    <string name="notif_warning_text">You have used %1$d%% of your monthly budget (%2$s of %3$s).</string>
+    <string name="notif_exceeded_title">Budget exceeded</string>
+    <string name="notif_exceeded_text">You spent %1$s, above your budget of %2$s.</string>
+    <string name="notif_summary_title">Monthly summary</string>
+    <string name="notif_summary_text">Income %1$s, expenses %2$s, balance %3$s.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile and settings</string>
+    <string name="label_role">Role: %1$s</string>
+    <string name="btn_update_name">Update name</string>
+    <string name="hint_current_password">Current password</string>
+    <string name="hint_new_password">New password</string>
+    <string name="btn_change_password">Change password</string>
+    <string name="support_section">Help and support</string>
+    <string name="btn_call_support">Call support</string>
+    <string name="btn_sms_support">Send SMS to support</string>
+    <string name="btn_user_guide">Open user guide (PDF)</string>
+    <string name="btn_logout">Log out</string>
+    <string name="msg_name_updated">Name updated</string>
+    <string name="msg_password_changed">Password changed</string>
+    <string name="error_current_password">Current password is incorrect</string>
+    <string name="error_no_app">No app available for this action</string>
+
+    <!-- User guide -->
+    <string name="guide_title">User guide</string>
+    <string name="page_label">Page %1$d / %2$d</string>
+    <string name="prev_page">Previous</string>
+    <string name="next_page">Next</string>
+    <string name="error_guide">Could not open the guide</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Administrator dashboard</string>
+    <string name="label_total_users">Users</string>
+    <string name="label_total_transactions">Transactions</string>
+    <string name="label_global_income">Global income</string>
+    <string name="label_global_expenses">Global expenses</string>
+    <string name="top_categories">Most used categories</string>
+    <string name="categories_usage">%1$s (%2$d)</string>
+    <string name="btn_manage_users">Manage users</string>
+    <string name="btn_manage_categories">Manage categories</string>
+    <string name="btn_view_all_transactions">View all transactions</string>
+    <string name="users_title">Manage users</string>
+    <string name="btn_add_user">Add user</string>
+    <string name="add_user">Add user</string>
+    <string name="edit_user">Edit user</string>
+    <string name="hint_password_keep">New password (leave blank to keep)</string>
+    <string name="user_status_active">Active</string>
+    <string name="user_status_inactive">Inactive</string>
+    <string name="user_row_info">%1$s - %2$s</string>
+    <string name="user_month_info">This month: %1$s spent / budget %2$s</string>
+    <string name="confirm_toggle_title">Change account status?</string>
+    <string name="confirm_deactivate">Deactivate %1$s? They will no longer be able to log in.</string>
+    <string name="confirm_activate">Activate %1$s?</string>
+    <string name="error_cannot_deactivate_self">You cannot deactivate your own account</string>
+    <string name="msg_user_saved">User saved</string>
+    <string name="msg_status_changed">Status updated</string>
+    <string name="categories_title">Manage categories</string>
+    <string name="btn_add_category">Add category</string>
+    <string name="add_category">Add category</string>
+    <string name="edit_category">Edit category</string>
+    <string name="hint_category_name">Category name</string>
+    <string name="category_row">%1$s  (%2$s)</string>
+    <string name="error_category_name">Name is required</string>
+    <string name="error_category_exists">This category already exists</string>
+    <string name="error_category_in_use">This category is used by transactions and cannot be deleted</string>
+    <string name="confirm_delete_category">Delete category %1$s?</string>
+    <string name="msg_category_saved">Category saved</string>
+</resources>

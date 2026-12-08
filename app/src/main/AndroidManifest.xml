@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Android 13+: needed to show notifications (the user is asked at runtime) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartExpenseTracker">
+
+        <!-- Only LoginActivity is the entry point of the app (MAIN + LAUNCHER) -->
+        <activity
+            android:name=".controller.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- All other screens are private: exported="false" means no other app can open them -->
+        <activity android:name=".controller.RegisterActivity" android:exported="false" />
+        <activity android:name=".controller.UserDashboardActivity" android:exported="false" />
+        <activity android:name=".controller.AdminDashboardActivity" android:exported="false" />
+        <activity android:name=".controller.AddTransactionActivity" android:exported="false" />
+        <activity android:name=".controller.TransactionListActivity" android:exported="false" />
+        <activity android:name=".controller.BudgetActivity" android:exported="false" />
+        <activity android:name=".controller.StatisticsActivity" android:exported="false" />
+        <activity android:name=".controller.ManageUsersActivity" android:exported="false" />
+        <activity android:name=".controller.ManageCategoriesActivity" android:exported="false" />
+        <activity android:name=".controller.ProfileActivity" android:exported="false" />
+        <activity android:name=".controller.UserGuideActivity" android:exported="false" />
+    </application>
+</manifest>

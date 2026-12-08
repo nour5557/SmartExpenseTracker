@@ -1,0 +1,169 @@
+<resources>
+    <string name="app_name">Smart Expense Tracker</string>
+    <string name="support_sms_body">Bonjour, j\'ai besoin d\'aide avec Smart Expense Tracker.</string>
+
+    <string name="login_title">Bon retour</string>
+    <string name="login_subtitle">Connectez-vous pour gérer vos finances</string>
+    <string name="hint_email">E-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="hint_name">Nom complet</string>
+    <string name="hint_confirm_password">Confirmer le mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="link_register">Pas de compte ? S\'inscrire</string>
+    <string name="register_title">Créer un compte</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="link_login">Déjà un compte ? Se connecter</string>
+    <string name="error_name_required">Le nom est obligatoire</string>
+    <string name="error_email_invalid">Entrez un e-mail valide</string>
+    <string name="error_password_short">Le mot de passe doit contenir au moins 6 caractères</string>
+    <string name="error_password_mismatch">Les mots de passe ne correspondent pas</string>
+    <string name="error_email_taken">Cet e-mail est déjà utilisé</string>
+    <string name="error_login_failed">E-mail ou mot de passe incorrect</string>
+    <string name="error_account_disabled">Ce compte a été désactivé</string>
+    <string name="msg_registered">Compte créé. Veuillez vous connecter.</string>
+    <string name="error_generic">Une erreur est survenue</string>
+    <string name="error_access_denied">Accès refusé</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_history">Historique</string>
+    <string name="nav_add">Ajouter</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_stats">Stats</string>
+
+    <string name="greeting">Bonjour, %1$s</string>
+    <string name="label_income">Revenus</string>
+    <string name="label_expenses">Dépenses</string>
+    <string name="label_balance">Solde du mois</string>
+    <string name="label_budget">Budget mensuel</string>
+    <string name="no_budget">Aucun budget défini pour ce mois</string>
+    <string name="no_budget_short">pas de budget</string>
+    <string name="budget_summary">%1$s sur %2$s utilisés (%3$d%%)</string>
+    <string name="recent_transactions">Transactions récentes</string>
+    <string name="no_transactions">Aucune transaction</string>
+    <string name="expense_summary">Principales dépenses du mois</string>
+    <string name="no_expenses">Aucune dépense ce mois-ci</string>
+
+    <string name="add_transaction">Ajouter une transaction</string>
+    <string name="edit_transaction">Modifier la transaction</string>
+    <string name="hint_title">Titre</string>
+    <string name="hint_amount">Montant</string>
+    <string name="type_income">Revenu</string>
+    <string name="type_expense">Dépense</string>
+    <string name="label_category">Catégorie</string>
+    <string name="hint_description">Description (facultatif)</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="pick_date">Date : %1$s</string>
+    <string name="error_title_required">Le titre est obligatoire</string>
+    <string name="error_amount_invalid">Entrez un montant supérieur à 0</string>
+    <string name="error_category_required">Choisissez une catégorie</string>
+    <string name="msg_saved">Enregistré</string>
+    <string name="msg_deleted">Supprimé</string>
+    <string name="msg_not_saved">Échec de l\'enregistrement</string>
+    <string name="confirm_delete_title">Supprimer la transaction ?</string>
+    <string name="confirm_delete_msg">Cette action est irréversible.</string>
+    <string name="history_title">Historique des transactions</string>
+    <string name="all_transactions_title">Toutes les transactions (lecture seule)</string>
+    <string name="hint_search">Rechercher un titre ou une description</string>
+    <string name="all_categories">Toutes les catégories</string>
+    <string name="date_from">Du</string>
+    <string name="date_to">Au</string>
+    <string name="btn_reset">Réinitialiser</string>
+    <string name="transaction_count">%1$d transactions</string>
+    <string-array name="filter_types">
+        <item>Tous les types</item>
+        <item>Revenu</item>
+        <item>Dépense</item>
+    </string-array>
+
+    <string name="budget_title">Budget mensuel</string>
+    <string name="hint_budget_amount">Limite de dépenses</string>
+    <string name="btn_save_budget">Enregistrer le budget</string>
+    <string name="label_spent">Dépensé : %1$s</string>
+    <string name="label_remaining">Restant : %1$s</string>
+    <string name="status_ok">Vous êtes dans votre budget.</string>
+    <string name="status_warning">Attention : vous avez utilisé 80 pour cent ou plus de votre budget.</string>
+    <string name="status_exceeded">Alerte : vous avez dépassé votre budget !</string>
+    <string name="msg_budget_saved">Budget enregistré</string>
+
+    <string name="stats_title">Statistiques</string>
+    <string name="label_total_income">Total des revenus</string>
+    <string name="label_total_expenses">Total des dépenses</string>
+    <string name="label_total_balance">Solde total</string>
+    <string name="highest_category">Catégorie la plus coûteuse (ce mois)</string>
+    <string name="expenses_by_category">Dépenses par catégorie (ce mois)</string>
+    <string name="monthly_comparison">Dépenses mensuelles (6 derniers mois)</string>
+    <string name="vs_last_month">Par rapport au mois dernier : %1$s</string>
+    <string name="btn_send_summary">Envoyer le résumé mensuel</string>
+    <string name="msg_summary_sent">Notification de résumé envoyée</string>
+    <string name="none">Aucune</string>
+
+    <string name="notif_channel_name">Alertes de budget</string>
+    <string name="notif_channel_desc">Avertissements quand votre budget est presque utilisé ou dépassé</string>
+    <string name="notif_warning_title">Avertissement de budget</string>
+    <string name="notif_warning_text">Vous avez utilisé %1$d%% de votre budget mensuel (%2$s sur %3$s).</string>
+    <string name="notif_exceeded_title">Budget dépassé</string>
+    <string name="notif_exceeded_text">Vous avez dépensé %1$s, au-dessus de votre budget de %2$s.</string>
+    <string name="notif_summary_title">Résumé mensuel</string>
+    <string name="notif_summary_text">Revenus %1$s, dépenses %2$s, solde %3$s.</string>
+
+    <string name="profile_title">Profil et paramètres</string>
+    <string name="label_role">Rôle : %1$s</string>
+    <string name="btn_update_name">Modifier le nom</string>
+    <string name="hint_current_password">Mot de passe actuel</string>
+    <string name="hint_new_password">Nouveau mot de passe</string>
+    <string name="btn_change_password">Changer le mot de passe</string>
+    <string name="support_section">Aide et assistance</string>
+    <string name="btn_call_support">Appeler l\'assistance</string>
+    <string name="btn_sms_support">Envoyer un SMS à l\'assistance</string>
+    <string name="btn_user_guide">Ouvrir le guide (PDF)</string>
+    <string name="btn_logout">Se déconnecter</string>
+    <string name="msg_name_updated">Nom mis à jour</string>
+    <string name="msg_password_changed">Mot de passe modifié</string>
+    <string name="error_current_password">Le mot de passe actuel est incorrect</string>
+    <string name="error_no_app">Aucune application disponible pour cette action</string>
+
+    <string name="guide_title">Guide d\'utilisation</string>
+    <string name="page_label">Page %1$d / %2$d</string>
+    <string name="prev_page">Précédent</string>
+    <string name="next_page">Suivant</string>
+    <string name="error_guide">Impossible d\'ouvrir le guide</string>
+
+    <string name="admin_title">Tableau de bord administrateur</string>
+    <string name="label_total_users">Utilisateurs</string>
+    <string name="label_total_transactions">Transactions</string>
+    <string name="label_global_income">Revenus globaux</string>
+    <string name="label_global_expenses">Dépenses globales</string>
+    <string name="top_categories">Catégories les plus utilisées</string>
+    <string name="categories_usage">%1$s (%2$d)</string>
+    <string name="btn_manage_users">Gérer les utilisateurs</string>
+    <string name="btn_manage_categories">Gérer les catégories</string>
+    <string name="btn_view_all_transactions">Voir toutes les transactions</string>
+    <string name="users_title">Gérer les utilisateurs</string>
+    <string name="btn_add_user">Ajouter un utilisateur</string>
+    <string name="add_user">Ajouter un utilisateur</string>
+    <string name="edit_user">Modifier l\'utilisateur</string>
+    <string name="hint_password_keep">Nouveau mot de passe (vide = inchangé)</string>
+    <string name="user_status_active">Actif</string>
+    <string name="user_status_inactive">Inactif</string>
+    <string name="user_row_info">%1$s - %2$s</string>
+    <string name="user_month_info">Ce mois : %1$s dépensés / budget %2$s</string>
+    <string name="confirm_toggle_title">Changer le statut du compte ?</string>
+    <string name="confirm_deactivate">Désactiver %1$s ? Cet utilisateur ne pourra plus se connecter.</string>
+    <string name="confirm_activate">Activer %1$s ?</string>
+    <string name="error_cannot_deactivate_self">Vous ne pouvez pas désactiver votre propre compte</string>
+    <string name="msg_user_saved">Utilisateur enregistré</string>
+    <string name="msg_status_changed">Statut mis à jour</string>
+    <string name="categories_title">Gérer les catégories</string>
+    <string name="btn_add_category">Ajouter une catégorie</string>
+    <string name="add_category">Ajouter une catégorie</string>
+    <string name="edit_category">Modifier la catégorie</string>
+    <string name="hint_category_name">Nom de la catégorie</string>
+    <string name="category_row">%1$s  (%2$s)</string>
+    <string name="error_category_name">Le nom est obligatoire</string>
+    <string name="error_category_exists">Cette catégorie existe déjà</string>
+    <string name="error_category_in_use">Cette catégorie est utilisée et ne peut pas être supprimée</string>
+    <string name="confirm_delete_category">Supprimer la catégorie %1$s ?</string>
+    <string name="msg_category_saved">Catégorie enregistrée</string>
+</resources>
